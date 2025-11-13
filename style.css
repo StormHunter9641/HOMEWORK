@@ -1,0 +1,173 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 60px 20px;
+    display: flex;
+    justify-self: center;
+    align-items: center;
+}
+
+.resume-card {
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+    width: 100%;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+#profile-photo {
+    border-radius: 50%;
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    margin-right: 20px;
+}
+
+section {
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.rompompom{
+  width: 55%;
+  aspect-ratio: 16/10;
+  border-radius: 12px;
+  padding: 10px;
+  background: linear-gradient(180deg,#ffffff 0%, #c8ff00 100%);
+  box-shadow: 0 14px 40px rgba(123,63,255,0.12);
+}
+
+#game {
+  width: 100%;
+  filter: brightness(1.2); 
+}
+
+#game:hover {
+  transform: scale(1.4);
+  filter: brightness(1.6);
+}
+
+footer {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 0.8em;
+    color: #777777;
+}
+
+
+
+
+button {
+    padding: 10px 15px;
+    background: #000000;
+    color: #ffffff;
+    border: 1px solid #000000;
+    border-radius: 40px;
+    cursor: pointer;
+
+    /* А ось тут, коротче хотів щоб кнопка була завжди на екрані, гадаю так краще?
+    Ну реально людина зайшла на сайт І ЩОБ в ночі їй не вижигало очі треба повністю продивитися сайт? ДА це брэд. */
+  
+    position: fixed;
+    left: 20px;
+    top: 20%;
+    transform: translateY(-50%);
+    z-index: 1000;
+
+
+}
+
+.dark-mode {
+    background-color: #333333;
+    color: #ffffff;
+}
+
+.dark-mode .resume-card {
+    background-color: #444444;
+    color: #ffffff;
+}
+
+.dark-mode section {
+    background-color: #555555;
+    color: #ffffff;
+}
+
+.dark-mode button {
+    background: #ffffff;
+    color: #000000;
+    border: 1px solid #ffffff;
+}
+
+.dark-mode footer {
+    color: #cccccc;
+}
+
+
+/* Щоб ось ця фігня з особистим проєктом и градієнт не вибивався з гамми сайту його також міняємо */
+
+.dark-mode .rompompom{
+    background: linear-gradient(180deg,#555555 0%, #a200ff 100%)
+
+
+}
+
+/* Щоб ось ця фігня з особистим проєктом и градієнт не вибивався з гамми сайту його також міняємо */
+
+#secret-section {
+    background-color: #333333;
+    color: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    margin-top: 20px;
+    text-align: center;
+}
+
+#password-area {
+    margin-top: 10px;
+}
+
+#password-input {
+    padding: 8px;
+    margin: 10px 5px;
+    border-radius: 4px;
+    border: 1px solid #555555;
+    background-color: #444444;
+    color: #ffffff;
+}
+
+#check-password {
+    padding: 8px 16px;
+    background-color: #5c5cff;
+    color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+#check-password:hover {
+    background-color: #4040ff;
+}
+
+.hidden {
+    display: none;
+}
+
+#secret-content {
+    margin-top: 15px;
+    background-color: #444444;
+    padding: 15px;
+    border-radius: 6px;
+}
+
